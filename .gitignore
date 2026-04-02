@@ -1,0 +1,11 @@
+stt_env/
+models/
+.claude/
+logs/
+__pycache__/
+*.bin
+*.dll
+*.lib
+*.pth
+*.pyc
+*.wav
